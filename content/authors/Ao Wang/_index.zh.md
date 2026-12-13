@@ -12,7 +12,7 @@ interests:
 - Large Language Model
 - Blockchain
 enrollment_year: 2023
-website: https://aowang.ai/
+website: https://www.orville.wang/
 avatar_source: ao_wang.jpg
 academic_degree: 硕士
 academic_status: 已毕业
@@ -26,7 +26,7 @@ social:
   link: mailto:2331623@tongji.edu.cn
 - icon: globe
   icon_pack: fas
-  link: https://aowang.ai/
+  link: https://www.orville.wang/
 highlight_name: false
 user_groups:
 - '2023'

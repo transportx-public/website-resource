@@ -5,14 +5,14 @@ last_name: "Gan"
 authors:
   - "Tian Gan"
 superuser: false
-role: "Ph.D. Student"
+role: "Ph.D. Graduate"
 organizations: []
 bio: ""
 interests: []
 enrollment_year: 2021
 avatar_source: "tian_gan.jpg"
 academic_degree: "Ph.D"
-academic_status: "Student"
+academic_status: "Graduate"
 name_chinese: "甘田"
 education:
   courses: []

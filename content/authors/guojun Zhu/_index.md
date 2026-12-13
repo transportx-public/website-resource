@@ -5,7 +5,7 @@ last_name: "Zhu"
 authors:
   - "Guojun Zhu"
 superuser: false
-role: "Ph.D. Student"
+role: "Ph.D. Graduate"
 organizations: []
 bio: ""
 interests:
@@ -15,7 +15,7 @@ interests:
 enrollment_year: 2019
 avatar_source: "guojun_zhu.jpg"
 academic_degree: "Ph.D"
-academic_status: "Student"
+academic_status: "Graduate"
 name_chinese: "朱国军"
 education:
   courses: []

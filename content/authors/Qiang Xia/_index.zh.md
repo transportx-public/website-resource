@@ -11,7 +11,7 @@ bio: ''
 interests:
 - Human Mobility and LLMs
 enrollment_year: 2024
-website: https://ran24.org/
+website: https://ran-blog.vercel.app/
 avatar_source: qiang_xia.jpg
 academic_degree: 博士
 academic_status: 在读
@@ -25,7 +25,7 @@ social:
   link: mailto:xiaqiang@tongji.edu.cn
 - icon: globe
   icon_pack: fas
-  link: https://ran24.org/
+  link: https://ran-blog.vercel.app/
 highlight_name: false
 user_groups:
 - '2024'

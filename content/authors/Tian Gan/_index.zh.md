@@ -5,14 +5,14 @@ last_name: Gan
 authors:
 - Tian Gan
 superuser: false
-role: 博士研究生
+role: 博士毕业生
 organizations: []
 bio: ''
 interests: []
 enrollment_year: 2021
 avatar_source: tian_gan.jpg
 academic_degree: 博士
-academic_status: 在读
+academic_status: 已毕业
 name_chinese: 甘田
 education:
   courses: []

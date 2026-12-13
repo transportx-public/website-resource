@@ -5,7 +5,7 @@ last_name: "Ren"
 authors:
   - "Pengju Ren"
 superuser: false
-role: "Ph.D. Student"
+role: "Ph.D. Graduate"
 organizations: []
 bio: ""
 interests:
@@ -13,7 +13,7 @@ interests:
 enrollment_year: 2021
 avatar_source: "pengju_ren.jpg"
 academic_degree: "Ph.D"
-academic_status: "Student"
+academic_status: "Graduate"
 name_chinese: "任鹏举"
 education:
   courses: []
